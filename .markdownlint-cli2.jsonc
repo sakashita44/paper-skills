@@ -1,6 +1,15 @@
 {
     // 除外対象は .gitignore から取る (markdownlint-cli2 は .markdownlintignore を読まない)
     "gitignore": true,
+    "overrides": [
+        {
+            "filter": ["CLAUDE.md"],
+            "combine": "merge",
+            "config": {
+                "MD041": false,
+            },
+        },
+    ],
     "config": {
         "MD003": {
             "style": "atx",

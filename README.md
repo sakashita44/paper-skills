@@ -4,10 +4,10 @@
 
 ## Skill
 
-| Skill | 用途 |
-| --- | --- |
+| Skill                                        | 用途                                                 |
+| -------------------------------------------- | ---------------------------------------------------- |
 | [review-paper](skills/review-paper/SKILL.md) | 研究の位置づけ、方法、結果、考察、論文構成を評価する |
-| [polish-en](skills/polish-en/SKILL.md) | 英文の文法、語法、明瞭性、簡潔性を改善する |
+| [polish-en](skills/polish-en/SKILL.md)       | 英文の文法、語法、明瞭性、簡潔性を改善する           |
 
 ## 導入
 
